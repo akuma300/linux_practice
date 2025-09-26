@@ -1,0 +1,8 @@
+- cd
+- ls
+- mkdir
+- touch
+- cp
+- -r
+- rm
+- vim
