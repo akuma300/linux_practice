@@ -1,0 +1,193 @@
+    1  docker stop debian
+    2  docker stop debian
+    3  docker stop debian
+    4  ls 
+    5  ls -オプション パス
+    6  ls -オプション パス
+    7  ls -オプション パス
+    8  ls -オプション パスls -オプション パス
+    9  exit
+   10  cd 
+   11  ls
+   12  /
+   13  /
+   14  pwd
+   15  cd /root
+   16  pwd
+   17  /
+   18  cd user
+   19  cd /user
+   20  cd usr
+   21  exit
+   22  docker stop debian
+   23  docker stop debian
+   24  exit
+   25  ls
+   26  cd /home
+   27  ls
+   28  vi README.md
+   29  vi README.md
+   30  vi  README.md
+   31  vi README.md
+   32  ls -la
+   33  docker stop debiandocker stop debian
+   34  rm .README.md.swp
+   35  ls
+   36  vi README.md
+   37  vim any.md
+   38  vi README.md
+   39  vi README.md
+   40  git status
+   41  ls
+   42  cd /root
+   43  ls
+   44  git status
+   45  git branch
+   46  gitb log
+   47  git log
+   48  git status
+   49  git diff
+   50  cls
+   51  ;s
+   52  ls
+   53  cd /server_lesson
+   54  cd /root /
+   55  ls
+   56  docker stop debian
+   57  docker ps
+   58  ls
+   59  docker stop debian
+   60  exit
+   61  ls
+   62  cd root
+   63  ls
+   64  cd /root/server_resson/linux_practice1/public
+   65  ls
+   66  pwd
+   67  cd /root/server_resson/linux_practice1/
+   68  mv public tmp
+   69  ls
+   70  pwd
+   71  pwd
+   72  cd /root
+   73  ls
+   74  rm server_resson
+   75  rm -r server_resson
+   76  ls
+   77  server_lesson
+   78  ls
+   79  cd server_lesson
+   80  ls
+   81  cd linux_practice1
+   82  ls
+   83  cp -r public tmp
+   84  ls
+   85  cd tmp
+   86  ls
+   87  rm index_bk.php
+   88  ls
+   89  pwd
+   90  /root
+   91  cd /root
+   92  ls
+   93  cd server_lesson
+   94  ls
+   95  touch README.md
+   96  ls
+   97  cd README.md
+   98  ls
+   99  vim README.md
+  100  git status
+  101  git add .
+  102  git status
+  103  git status
+  104  git log
+  105  git commit -m"review first"
+  106  git status
+  107  git log
+  108  ls
+  109  mkdir linux_practice2
+  110  ls
+  111  cd linux_practice2
+  112  ls
+  113  pwd
+  114  touch gizumo{01..50}.md
+  115  ls
+  116  cd /root
+  117  ls
+  118  cd server_lesson
+  119  ls
+  120  rm -r linux_practice2
+  121  ls
+  122  mkdir -p linux_practice2/documents
+  123  ls
+  124  cd linux_practice2
+  125  ls
+  126  cd documents
+  127  ls
+  128  touch gizumo{01..50}.md
+  129  ls
+  130  pwd
+  131  cd /root/server_lesson/linux_practice2
+  132  ls
+  133  mkdir trash
+  134  ls
+  135  mv gizumo{20..40} /root/server_lesson/linux_prctice2/trash
+  136  mv gizumo{20..40} /root/server_lesson/linux_prctice2/trash/
+  137  mv gizumo{20..40} /.root/server_lesson/linux_prctice2/trash
+  138   mv gizumo{20..40}.md trash/.
+  139  ls
+  140  cd docments
+  141  cd documents
+  142  ls
+  143  pwd
+  144  cd /root/server_lesson/linux_practice2
+  145  ls
+  146  mv -r mv gizumo{20..40}.md trash/.
+  147  mv -r gizumo{20..40}.md trash/.
+  148  mv gizumo{20..40}.md /root/server_lesson/linux_prctice2/trash
+  149   mv gizumo{20..40}.md /root/server_lesson/linux_prctice2/trash/.
+  150  mv gizumo{20..40}.md trash
+  151  mv gizumo{20..40}.md trash/.
+  152  ls
+  153  cd documents
+  154  mv gizumo{20..40}.md trash
+  155  mv gizumo{20..40}.md /root/server_lesson/linux_prctice2/trash/.
+  156  pwd
+  157  mv gizumo{20..40}.md /root/server_lesson/linux_prctice2/trash
+  158  pwd
+  159  ls
+  160  mv gizumo{20..40}.md /root/server_lesson/linux_prctice2/trash
+  161  mv gizumo{20..40}.md /root/server_lesson/linux_prctice2/trash/
+  162  mv gizumo{20..40}.md /root/server_lesson/linux_prctice2
+  163  pwd
+  164  ls
+  165  ls
+  166  -ld /root/server_lesson/linux_prctice2
+  167  cd /root/server_lesson/linux_prctice2
+  168  pwd
+  169  mv gizumo{20..40}.md /root/server_lesson/linux_practice2/trash
+  170  ls
+  171  ls
+  172  pwd
+  173  cd /root/server_lesson/linux_practice2
+  174  ls
+  175  cd trash
+  176  ls
+  177  ls
+  178  pwd
+  179  cd /root/server_lesson/linux_practice2
+  180  ls
+  181  touch .gitignore
+  182  ls
+  183  vi .gitignore
+  184  vi .gitignore
+  185  history 300
+  186  pwd
+  187  ls
+  188  cd /root/server_lesson
+  189  ls
+  190  linux_practice2
+  191  cd linux_practice2
+  192  ls
+  193  history 300 > exec_command.log
